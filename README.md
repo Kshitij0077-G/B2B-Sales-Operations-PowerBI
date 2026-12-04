@@ -9,8 +9,8 @@ An executive-ready **B2B Sales & Operations** dashboard built in **Microsoft Pow
 ## Executive Summary & Key Insights
 
 * **Top-Line Performance:** Generated **$526.64K** in total sales across **80** distinct orders and **47** active customer accounts, with an average order-to-pay cycle of **32.84 days**.
-* **Regional Leadership:** **Europe** leads regional revenue (~$165K), followed by the **Middle East** (~$118K), **Asia Pacific** (~$103K), **North America** (~$98K), and **Latin America** (~$42K).
-* **Product Category Drivers:** **Electronics** (~$130K) and **Apparel** (~$101K) account for the largest share of product revenue, outperforming Home, Sports, Beauty, and Industrial lines.
+* **Regional Leadership:** **Europe** leads regional revenue (approx. $165K), followed by the **Middle East** (approx. $118K), **Asia Pacific** (approx. $103K), **North America** (approx. $98K), and **Latin America** (approx. $42K).
+* **Product Category Drivers:** **Electronics** (approx. $130K) and **Apparel** (approx. $101K) account for the largest share of product revenue, outperforming Home, Sports, Beauty, and Industrial lines.
 * **Balanced Channel Distribution:** Order volume is split evenly at **25% (20 orders each)** across **Field Sale**, **Online Store**, **Retail Partner**, and **Wholesale** channels.
 * **Inventory & Account Concentration:** Monthly inventory units peaked in June 2025 at **7.8K** units (dipping to **4.7K** in August 2025), while **Cascade Retail** ($29,202) and **Cascade Commerce** ($22,257) lead customer revenue.
 
