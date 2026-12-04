@@ -111,3 +111,4 @@ B2B-Sales-Operations-PowerBI/
 1. Clone this repository or download `powerbi/Enterprise_Sales_Operations.pbix`.
 2. Open the file in **Microsoft Power BI Desktop**.
 3. Use the **Segment**, **Region**, and **Year** slicers—or click any bar, donut segment, or customer row—to dynamically cross-filter the report.
+
