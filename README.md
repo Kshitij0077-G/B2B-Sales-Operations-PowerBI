@@ -26,7 +26,7 @@ Before any visuals or KPIs could be built, the raw source model suffered from se
 
 To establish a single source of truth, the data model was rebuilt from the ground up in Power Query and Power BI Model View into a disciplined **Star/Galaxy schema** with clear one-to-many (`1:*`) single-direction filtering:
 
-![Clean Star/Galaxy Data Model](assets/data-model.png)
+![Clean Star/Galaxy Data Model](assets/Clean_Data_Model.pbix.png)
 
 ### Key Modeling Improvements
 * **Consolidated Transactional Fact Tables:**
