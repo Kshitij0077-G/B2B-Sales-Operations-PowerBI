@@ -8,7 +8,7 @@ An executive-grade **B2B Sales & Operations Analytics** Power BI solution showca
 
 Before any visuals or KPIs could be built, the raw source model suffered from severe structural issues that broke filtering, caused ambiguous paths, and prevented reliable cross-subject reporting:
 
-![Initial Raw Data Model](assets/incorrect-data-model.png)
+![Initial Raw Data Model](assets/Initial_Raw_Data_Model.png)
 
 * **Fragmented Fact Tables & Duplicated Sources:** Order history was split across separate annual tables (`ORDERS_2025` and `ORDERS_2026`), shipment data was duplicated across `shipments` and `Sheet1`, and transactional lines were scattered across `INVOICES`, `invoice_lines`, `order_line_items`, and `payments`.
 * **Circular Paths, Inactive Relationships & Bidirectional Traps:** Multiple competing join paths between `INVOICES`, `ORDERS_2026`, `CUST_MASTER`, `customer_contacts`, and `payments` created inactive dotted relationships and bidirectional filters (`1:*` loops) that risked double-counting or filter propagation errors.
