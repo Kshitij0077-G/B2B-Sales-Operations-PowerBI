@@ -2,23 +2,17 @@
 
 An executive-grade **B2B Sales & Operations Analytics** Power BI solution showcasing the full analytics lifecycle: diagnosing and untangling a fragmented, error-prone source schema into a clean **Star/Galaxy data model**, building centralized DAX measures, and designing an F-pattern executive dashboard across 2025–2026 commercial and inventory operations.
 
-![B2B Sales & Operations Analytics Dashboard](assets/Dashboard_Overview.png)
-
 ---
 
 ## 1. The Challenge: Untangling the Initial Data Model
 
 Before any visuals or KPIs could be built, the raw source model suffered from severe structural issues that broke filtering, caused ambiguous paths, and prevented reliable cross-subject reporting:
 
+![Initial Raw Data Model](assets/incorrect-data-model.png)
+
 * **Fragmented Fact Tables & Duplicated Sources:** Order history was split across separate annual tables (`ORDERS_2025` and `ORDERS_2026`), shipment data was duplicated across `shipments` and `Sheet1`, and transactional lines were scattered across `INVOICES`, `invoice_lines`, `order_line_items`, and `payments`.
 * **Circular Paths, Inactive Relationships & Bidirectional Traps:** Multiple competing join paths between `INVOICES`, `ORDERS_2026`, `CUST_MASTER`, `customer_contacts`, and `payments` created inactive dotted relationships and bidirectional filters (`1:*` loops) that risked double-counting or filter propagation errors.
 * **Unpromoted Headers & Floating Lookup Tables:** Critical tables such as `inventory`, `regions`, `cities`, `dim_order`, and `campaign_skus` imported with unpromoted generic headers (`Column1`, `Column2`, …), while `sales_targets`, `exchange_rates`, and `CAMPAIGN_LOG` sat completely disconnected from the model—making target-vs-actual or date-based analysis impossible.
-
-<details>
-<summary><strong>View Initial Raw Data Model (Before Restructuring)</strong></summary>
-
-![Initial Raw Data Model](assets/Initial_Raw_Data_Model.png)
-</details>
 
 ---
 
@@ -26,7 +20,7 @@ Before any visuals or KPIs could be built, the raw source model suffered from se
 
 To establish a single source of truth, the data model was rebuilt from the ground up in Power Query and Power BI Model View into a disciplined **Star/Galaxy schema** with clear one-to-many (`1:*`) single-direction filtering:
 
-![Clean Star/Galaxy Data Model](assets/Clean_Data_Model.pbix.png)
+![Clean Star/Galaxy Data Model](assets/data-model.png)
 
 ### Key Modeling Improvements
 * **Consolidated Transactional Fact Tables:**
@@ -59,6 +53,8 @@ target_revenue = SUM(fact_targets[target_revenue])
 ## 3. Dashboard Development & Visual Design
 
 Once the Star/Galaxy relationships and DAX measures were validated, the **B2B Sales & Operations Analytics** report page was built to support executive decision-making and interactive exploration across **Segment**, **Region**, and **Year**:
+
+![B2B Sales & Operations Analytics Dashboard](assets/dashboard-overview.png)
 
 ### F-Pattern Layout & Visual Architecture
 * **Top Row — Global Slicers & Executive KPI Cards:**
@@ -99,9 +95,9 @@ Once the Star/Galaxy relationships and DAX measures were validated, the **B2B Sa
 ```text
 B2B-Sales-Operations-PowerBI/
 ├── assets/
-│   ├── dashboard-overview.png       # Final B2B Sales & Operations Analytics dashboard
+│   ├── incorrect-data-model.png   # Original raw schema before restructuring
 │   ├── data-model.png             # Rebuilt Star/Galaxy schema
-│   └── incorrect-data-model.png   # Original raw schema before restructuring
+│   └── dashboard-overview.png       # Final B2B Sales & Operations Analytics dashboard
 ├── powerbi/
 │   └── Enterprise_Sales_Operations.pbix
 └── README.md
@@ -111,4 +107,3 @@ B2B-Sales-Operations-PowerBI/
 1. Clone this repository or download `powerbi/Enterprise_Sales_Operations.pbix`.
 2. Open the file in **Microsoft Power BI Desktop**.
 3. Use the **Segment**, **Region**, and **Year** slicers—or click any bar, donut segment, or customer row—to dynamically cross-filter the report.
-
