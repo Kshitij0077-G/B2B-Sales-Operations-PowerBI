@@ -2,7 +2,7 @@
 
 An executive-grade **B2B Sales & Operations Analytics** Power BI solution showcasing the full analytics lifecycle: diagnosing and untangling a fragmented, error-prone source schema into a clean **Star/Galaxy data model**, building centralized DAX measures, and designing an F-pattern executive dashboard across 2025–2026 commercial and inventory operations.
 
-![B2B Sales & Operations Analytics Dashboard](assets/dashboard-overview.png)
+![B2B Sales & Operations Analytics Dashboard](assets/Dashboard_Overview.png)
 
 ---
 
