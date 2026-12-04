@@ -95,11 +95,13 @@ Once the Star/Galaxy relationships and DAX measures were validated, the **B2B Sa
 ```text
 B2B-Sales-Operations-PowerBI/
 ├── assets/
-│   ├── incorrect-data-model.png   # Original raw schema before restructuring
-│   ├── data-model.png             # Rebuilt Star/Galaxy schema
-│   └── dashboard-overview.png       # Final B2B Sales & Operations Analytics dashboard
+│   ├── Clean_Data_Model.pbix.png
+│   ├── Dashboard_Overview.png
+│   └── Initial_Raw_Data_Model.png
+├── dataset/
+│   └── raw_tables.xlsx
 ├── powerbi/
-│   └── Enterprise_Sales_Operations.pbix
+│   └── Data_Model_Cleaning_Project.pbix
 └── README.md
 ```
 
