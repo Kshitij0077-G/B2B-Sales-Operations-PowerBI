@@ -54,7 +54,7 @@ target_revenue = SUM(fact_targets[target_revenue])
 
 Once the Star/Galaxy relationships and DAX measures were validated, the **B2B Sales & Operations Analytics** report page was built to support executive decision-making and interactive exploration across **Segment**, **Region**, and **Year**:
 
-![B2B Sales & Operations Analytics Dashboard](assets/dashboard-overview.png)
+![B2B Sales & Operations Analytics Dashboard](assets/Dashboard_Overview.png)
 
 ### F-Pattern Layout & Visual Architecture
 * **Top Row — Global Slicers & Executive KPI Cards:**
