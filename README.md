@@ -17,7 +17,7 @@ Before any visuals or KPIs could be built, the raw source model suffered from se
 <details>
 <summary><strong>View Initial Raw Data Model (Before Restructuring)</strong></summary>
 
-![Initial Raw Data Model](assets/incorrect-data-model.png)
+![Initial Raw Data Model](assets/Initial_Raw_Data_Model.png)
 </details>
 
 ---
